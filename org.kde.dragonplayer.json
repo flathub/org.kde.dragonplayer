@@ -22,8 +22,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/dragon-26.08.3.tar.xz",
-                    "sha256": "b40f419c8ac5d16a36c39001b477b0a88d19ef1abd0c2671b47dc64d846a96e3",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/dragon-26.12.0.tar.xz",
+                    "sha256": "047560b78527d79d9e78e11a99c980ce564718ad785812195bd95326dcd1697b",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
